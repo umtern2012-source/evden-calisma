@@ -90,4 +90,18 @@ body.dark-theme .footer-bottom{border-color:rgba(226,211,187,.2)}
   .hero-shade {
     background: rgba(15, 18, 15, .30) !important;
   }
+
+ .instagram-icon-link {
+   display: inline-flex;
+   margin-top: 15px;
+   color: #c58c65;
+   transition: transform .25s, color .25s;
+ }
+
+ .instagram-icon-link:hover {
+   color: #e0a477;
+   transform: scale(1.12);
+ }
+  
 }
+
