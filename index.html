@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ed">
+  <meta name="description" content="Evden, serbest zamanlı el işi aksesuar üretimi. Bileklik, kolye, halhal ve makrome ürünleri.">
+  <title>Birlikte Üretelim | Evden Aksesuar Üretimi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#anasayfa" aria-label="Birlikte Üretelim ana sayfa">
+      <span class="brand-mark">✳</span><span>BİRLİKTE <b>ÜRETELİM</b></span>
+    </a>
+    <div class="header-actions">
+      <button class="theme-choice" id="lightMode" type="button" aria-label="Aydınlık modu aç" title="Aydınlık mod">☀</button>
+      <button class="theme-choice" id="darkMode" type="button" aria-label="Karanlık modu aç" title="Karanlık mod">☾</button>
+      <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+    </div>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#calisma">Çalışma şekli</a>
+      <a href="#urunler">Ürünler</a>
+      <a href="#surec">Nasıl işler?</a>
+      <a href="#iletisim" class="nav-cta">Bize ulaşın</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-slideshow" id="heroSlideshow" aria-label="Bileklik fotoğrafları">
+          <img class="hero-slide active" src="assets/hero/hero-bileklik-pembe.webp" alt="Pembe boncuklu bilekliği elinde tutan model">
+          <img class="hero-slide" src="assets/hero/hero-bileklik-turkuaz.webp" alt="Turkuaz boncuklu bilekliği elinde tutan model">
+          <img class="hero-slide" src="assets/hero/hero-bileklik-renkli.webp" alt="Renkli boncuklu bilekliği elinde tutan model">
+          <img class="hero-slide" src="assets/hero/hero-bileklik-inci.webp" alt="İnci bilekliği elinde tutan model">
+          <img class="hero-slide" src="assets/hero/hero-bileklik-dogal-tas.webp" alt="Doğal taş bilekliği elinde tutan model">
+          <img class="hero-slide" src="assets/hero/hero-bileklik-mavi-orgu.webp" alt="Mavi örgü bilekliği elinde tutan model">
+          <div class="hero-progress" aria-label="Fotoğraf geçiş süresi"><span class="hero-progress-fill" id="heroProgressFill"></span></div>
+        </div>
+        </div>
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow light">EL EMEĞİ • ÖZENLİ ÜRETİM • BİRLİKTE KAZANÇ</p>
+        <h1>Bizimle çalışmak<br><em>ister misiniz?</em></h1>
+        <p class="hero-copy">El emeğinizi değerlendirin. Bileklikten kolyeye, halhaldan makrome tasarımlara uzanan üretim yolculuğumuza evinizden katılın.</p>
+        <a class="button button-light" href="#calisma">Çalışma detaylarını keşfet <span>↓</span></a>
+      </div>
+      <div class="hero-note"><span class="pulse"></span> Evden · Serbest zamanlı üretim</div>
+      <div class="hero-count"><b>01</b><span>/ 06</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="calisma">
+      <div class="section-kicker">BİRLİKTE ÜRETELİM</div>
+      <div class="intro-grid">
+        <h2>El emeğiniz,<br><em>kendi zamanınızda.</em></h2>
+        <div class="intro-text">
+          <p>Takı ve aksesuar üretmeyi seviyorsanız, sizinle tanışmak isteriz. Üretim için gerekli malzemeleri biz temin ediyoruz; siz de belirlenen modelleri evinizde, serbest zamanlı olarak hazırlıyorsunuz.</p>
+          <a href="#iletisim" class="text-link">Bize katılın <span>↗</span></a>
+        </div>
+      </div>
+      <div class="feature-strip">
+        <div><span class="feature-icon">⌂</span><b>Evden çalışma</b><small>Üretiminizi kendi alanınızda yapın.</small></div>
+        <div><span class="feature-icon">◷</span><b>Serbest zaman</b><small>Size uygun zamanlarda üretin.</small></div>
+        <div><span class="feature-icon">✧</span><b>Malzemeler bizden</b><small>Aksesuar malzemelerini biz sağlıyoruz.</small></div>
+      </div>
+    </section>
+
+    <section class="products-section" id="urunler">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><div class="section-kicker">ÜRÜN DÜNYAMIZ</div><h2>Üretim alanlarımız</h2></div>
+          <p>Modellerimiz haftalık olarak değişir. İlham veren ürün gruplarımızı keşfedin.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card product-large">
+            <div class="product-image"><img src="assets/bileklik-balik-motif.webp" alt="El işi makrome tasarımı" loading="lazy"><span class="product-index">01</span></div>
+            <div class="product-caption"><div><h3>Makrome</h3><p>El emeği makrome tasarımlar</p></div><span>↗</span></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/kolye-midye.webp" alt="Turkuaz midye uçlu boncuk kolye" loading="lazy"><span class="product-index">02</span></div>
+            <div class="product-caption"><div><h3>Kolye</h3><p>Boncuklu ve figürlü kolyeler</p></div><span>↗</span></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/bileklik-mavi-boncuk.webp" alt="Mavi boncuklu ince bileklik" loading="lazy"><span class="product-index">03</span></div>
+            <div class="product-caption"><div><h3>Bileklik</h3><p>Boncuklu bileklik modelleri</p></div><span>↗</span></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/kolye-yildiz.webp" alt="Beyaz yıldız figürlü takı tasarımı" loading="lazy"><span class="product-index">04</span></div>
+            <div class="product-caption"><div><h3>Bileklik</h3><p>Farklı renk ve taş detayları</p></div><span>↗</span></div>
+          </article>
+          <article class="product-card product-wide">
+            <div class="product-image"><img src="assets/aksesuar-renkli-zincir.webp" alt="Renkli taş detaylı altın tonlu aksesuar" loading="lazy"><span class="product-index">05</span></div>
+            <div class="product-caption"><div><h3>Doğal Taş</h3><p>Doğal taş detaylı tasarımlar</p></div><span>↗</span></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/bileklik-renkli-taslar.webp" alt="Kolye tasarımı" loading="lazy"><span class="product-index">06</span></div>
+            <div class="product-caption"><div><h3>Halhal</h3><p>Zarif ayak bileği aksesuarları</p></div><span>↗</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section-wrap" id="surec">
+      <div class="section-heading">
+        <div><div class="section-kicker">ÇALIŞMA SÜRECİ</div><h2>Nasıl çalışıyoruz?</h2></div>
+        <p>Üretimden teslimata kadar süreç, ekip koordinasyonuyla kolayca takip edilir.</p>
+      </div>
+      <div class="steps-scroll">
+        <article class="step-screen"><span class="step-number">01 <i>/ 04</i></span><p class="step-label">İLK ADIM</p><h3>Topluluğumuza<br><em>katılın.</em></h3><p class="step-detail">Sizi WhatsApp topluluğumuza ve ilgili gruplara ekliyoruz. Duyuruları ve bilgilendirmeleri buradan paylaşıyoruz.</p><div class="scroll-hint">Aşağı kaydırın <span>↓</span></div></article>
+        <article class="step-screen"><span class="step-number">02 <i>/ 04</i></span><p class="step-label">MALZEME DESTEĞİ</p><h3>Malzemeleriniz<br><em>bizden.</em></h3><p class="step-detail">Aksesuar üretimi için gereken tüm malzemeleri biz temin ediyoruz. Toplama ve dağıtım zamanını ekip başı belirler.</p><div class="scroll-hint">Aşağı kaydırın <span>↓</span></div></article>
+        <article class="step-screen"><span class="step-number">03 <i>/ 04</i></span><p class="step-label">ÜRETİM</p><h3>Evinizden,<br><em>kendi zamanınızda.</em></h3><p class="step-detail">Ürün modellerimiz haftalık olarak değişir. Güncel modeller ve üretim bilgileri gruplar üzerinden iletilir.</p><div class="scroll-hint">Aşağı kaydırın <span>↓</span></div></article>
+        <article class="step-screen"><span class="step-number">04 <i>/ 04</i></span><p class="step-label">TESLİM & ÖDEME</p><h3>Ürünü teslim edin,<br><em>ödemenizi alın.</em></h3><p class="step-detail">Ürünler firmaya teslim edilip kontrolleri sağlandıktan sonra ödeme, 1 hafta ila 10 iş günü içinde elden yapılır.</p></article>
+      </div>
+      <div class="notice"><span>!</span><div><strong>ÖNEMLİ BİLGİLENDİRME</strong><p>Toplama ve dağıtım zamanını ekip başı belirler. <b>Ödeme, ürünler teslim edilip kontrol edildikten sonra başlar</b> ve 1 hafta ila 10 iş günü içinde elden yapılır.</p></div></div>
+    </section>
+
+    <section class="join-banner">
+      <div class="join-inner">
+        <p class="eyebrow light">ÜRETİMDE YERİNİZİ ALIN</p>
+        <h2>Birlikte güzel<br><em>işler üretelim.</em></h2>
+        <p>Merak ettiklerinizi konuşalım. Size detayları memnuniyetle anlatalım.</p>
+        <a class="button button-light" href="#iletisim">İletişime geçin <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="iletisim">
+    <div class="footer-top">
+      <div><div class="section-kicker">İLETİŞİM</div><h2>Aklınızda kalan<br><em>sorular mı var?</em></h2><p>Çalışma şeklimiz ve üretim süreci hakkında bilgi almak için bize ulaşın.</p></div>
+      <div class="contact-card">
+        <span class="contact-label">BİZE ULAŞIN</span>
+        <div class="contact-actions">
+          <a class="button phone-button" href="tel:05529375106" aria-label="Telefon"><span class="phone-icon">☎</span> Telefon</a>
+          <a class="button whatsapp-button" href="https://wa.me/905529375106" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="wa-icon">◉</span> WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><a class="brand footer-brand" href="#anasayfa"><span class="brand-mark">✳</span><span>BİRLİKTE <b>ÜRETELİM</b></span></a><span>El emeğiyle, birlikte.</span><a href="#anasayfa">Yukarı çık ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
